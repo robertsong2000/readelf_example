@@ -1,0 +1,32 @@
+# Generated directory
+generated/
+
+# Compiled binary
+readelf_demo
+
+# Object files
+*.o
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+obj/
+bin/
+
+.trae/
